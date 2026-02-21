@@ -1,0 +1,8 @@
+# Programa de ejemplo
+# Autor: Tu Nombre
+
+def saludo(nombre):
+    return f"Hola, {nombre}! Bienvenido a GitHub."
+
+usuario = input("Ingresa tu nombre: ")
+print(saludo(usuario))
